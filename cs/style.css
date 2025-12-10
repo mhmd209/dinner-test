@@ -1,0 +1,102 @@
+body {
+    background-color: #fefbea;
+
+}
+
+.nav-icon {
+    font-size: 1.2rem;
+    color: #555;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.nav-icon:hover {
+    color: #fe3d29;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fe3d29;
+}
+
+.brand-icon {
+    background-color: #fe3d29;
+    width: 50px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.brand-icon i {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.navbar-light {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f5eedd;
+}
+
+
+.home .container {
+    display: grid;
+    grid-template-columns: 0.4fr 0.6fr;
+    height: 100vh;
+}
+
+.home .content {
+    padding: 40px;
+    background-color: white;
+}
+
+ul {
+    list-style: none;
+}
+
+
+
+.rating-badge {
+    background: #fff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ingredient-box {
+    background: #fff7e6;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.ingredient-number {
+    background: #ff7a00;
+    color: white;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 15px;
+    margin-right: 12px;
+}
+
+.time-box {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fa-icon {
+    font-size: 24px;
+    margin-bottom: 8px;
+    color: #ff7a00;
+}

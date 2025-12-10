@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./cs/bootstrap.min.css">
+    <link rel="stylesheet" href="./cs/all.min.css">
+    <link rel="stylesheet" href="./cs/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 py-2">
+        <div class="container">
+
+            <div class="d-flex align-items-center gap-3">
+                <div class="brand-icon d-flex justify-content-center align-items-center">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <div class="d-flex flex-column">
+                    <span class="fw-bold fs-3">What's For Dinner</span>
+                    <span class="text-muted fs-6">Your daily meal inspiration</span>
+                </div>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <div class="d-flex align-items-center gap-4 ms-auto">
+                    <i class="fa-solid fa-bookmark nav-icon"></i>
+                    <i class="fa-solid fa-clock-rotate-left nav-icon"></i>
+                    <i class="fa-solid fa-gear nav-icon"></i>
+
+                    <img src="./img/avatar-1.jpg" alt="Profile" class="profile-img">
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <section class="home">
+        <div class="container">
+
+            <div class="img-holder position-relative">
+                <img id="imgsource" src="img/TeriyakiChickenBowl.avif"
+                    class="img-fluid h-100 object-fit-cover rounded-4">
+                <div class="badge text-black bg-white position-absolute top-0 start-0 p-2 m-2">
+                    <i class="fa-solid fa-star text-warning"></i>
+                    <span id="rating">4.8</span>
+                    <span>(<span id="reviews">356</span>reviews)</span>
+
+
+                </div>
+
+                <div
+                    class="row bg-white position-absolute bottom-0 start-50 translate-middle-x w-75 text-center rounded-3 p-2">
+                    <div class="col-md-4">
+                        <i class="fa-solid fa-clock text-warning fs-4"></i>
+                        <h3 class="h6">Prep Time
+                            <p><span id="PrepTime">10</span> min</p>
+                        </h3>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="fa-solid fa-fire-burner text-danger fs-4"></i>
+                        <h3 class="h6">Cook Time
+                            <p><span id="CookTime">15</span> min</p>
+                        </h3>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="fa-solid fa-users text-primary fs-4"></i>
+                        <h3 class="h6">Servings
+                            <p><span id="Servings">2</span> people</p>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content position-relative">
+                <span id="difficulty" class="bg-success badge">Easy</span>
+                <span id="region" class="bg-info badge">American</span>
+                <h2 id="name" class="fw-bold">Teriyaki Chicken Bowl</h2>
+                <p id="desc">Garlicky shrimp in white wine butter sauce</p>
+                <div class="bg-danger text-white rounded-3 p-3" id="isExtended">
+                    <h5>Extended Preparation Time</h5>
+                    <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                </div>
+
+                <ul class="nav nav-tabs mt-3" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab"
+                            data-bs-target="#ingredients-tab-pane" type="button" role="tab"
+                            aria-controls="ingredients-tab-pane" aria-selected="true">ingredients</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="instrucions-tab" data-bs-toggle="tab"
+                            data-bs-target="#instrucions-tab-pane" type="button" role="tab"
+                            aria-controls="instrucions-tab-pane" aria-selected="false">instrucions</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab"
+                            data-bs-target="#nutrition-tab-pane" type="button" role="tab"
+                            aria-controls="nutrition-tab-pane" aria-selected="false">nutrition</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="chefstips-tab" data-bs-toggle="tab"
+                            data-bs-target="#chefstips-tab-pane" type="button" role="tab"
+                            aria-controls="chefstips-tab-pane" aria-selected="false">chefstips</button>
+                    </li>
+
+                </ul>
+                <div class="tab-content" id="myTabContent">
+                    <div class="tab-pane fade show active" id="ingredients-tab-pane" role="tabpanel"
+                        aria-labelledby="ingredients-tab" tabindex="0">
+                        <ul id="ingredients">
+                            <li>
+                                1 ingredients
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane fade" id="instrucions-tab-pane" role="tabpanel"
+                        aria-labelledby="instrucions-tab" tabindex="0">
+                        <ul id="instrucions">
+                            <li>
+                                instrucions
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane fade" id="nutrition-tab-pane" role="tabpanel" aria-labelledby="nutrition-tab"
+                        tabindex="0">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>Calories</p>
+                                    <p>
+                                        <span id="Calories">450</span> <span>kcl</span>
+                                    </p>
+
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>Protein</p>
+                                    <p>
+                                        <span id="Protein">14</span> <span>g</span>
+                                    </p>
+
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>Carbohydrates</p>
+                                    <p>
+                                        <span id="Carbohydrates">48</span> <span>g</span>
+                                    </p>
+
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>Fat</p>
+                                    <p>
+                                        <span id="Fat">16</span> <span>g</span>
+                                    </p>
+
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>Fiber</p>
+                                    <p>
+                                        <span id="Fiber">12</span> <span>g</span>
+                                    </p>
+
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <p>Sodium</p>
+                                    <p>
+                                        <span id="Sodium">480</span> <span>mg</span>
+                                    </p>
+
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="tab-pane fade" id="chefstips-tab-pane" role="tabpanel" aria-labelledby="chefstips-tab"
+                        tabindex="0">
+                        <ul id="chefstips">
+                            <li>
+                                chefstips
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <button class="btn btn-success position-absolute bottom-0 start-50 translate-middle-x"
+                    onclick="generateRandomMealindex()">Try Another Recipe</button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
